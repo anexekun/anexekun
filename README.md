@@ -1,8 +1,8 @@
 <p align="center">
   <h4 align="center"
     </a>
-   <img width="50" height="50" alt="image" src="korn alpha graph.jpg" /> 
-       <img width="50" height="50" alt="image" src="korn alpha graph.jpg" </br>
+   <img width="70" height="50" alt="image" src="korn alpha graph.jpg" /> 
+       <img width="70" height="50" alt="image" src="Alpha pattern #145528.jpg" </br>
 <div align="center">  
   </p>
           <!--  GAMES  -->  
