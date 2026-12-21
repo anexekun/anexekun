@@ -27,4 +27,4 @@
     <p align="center">
   <img width="300" height="450" alt="Image" src="cfce5de52c7f7ef1509fd387a8c02097.gif" />
    </p>
-<img width="100" height="300" alt="Image" src="korn header.jpg" />
+<img width="300" height="100" alt="Image" src="korn header.jpg" />
