@@ -8,7 +8,8 @@
           <!--  GAMES  -->  
   <details>
    <summary>${\textsf{\color{#c3c7c3}about}}$</summary>
-    infp 5w4; final fantasy (vii, viii, x) enthusiast; nu metal / alt metal enjoyer -> sam river's biggest glazer (๑ᵔ⤙ᵔ๑) </br>
+    infp 5w4; final fantasy (vii, viii, x) enthusiast; </br>
+    nu metal / alt metal enjoyer -> sam river's biggest glazer (๑ᵔ⤙ᵔ๑) </br>
     love limp bizkit, korn, deftones ♡ ; seeing limp bizkit in june!
   </details>
        <!--  GAMES  -->  
