@@ -20,6 +20,8 @@
     <summary>${\textsf{\color{90D5FF}my bsfs}}$</summary>
     yes they DO get a separate section ily ral, esli, monci, yasmine nd elias (∩˃o˂∩)♡
  </details>
+   <img width="300" height="450" alt="Image" src="cfce5de52c7f7ef1509fd387a8c02097.gif" />
+
   <img width="300" height="450" alt="Image" src="cfce5de52c7f7ef1509fd387a8c02097.gif" />
 
 
