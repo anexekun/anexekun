@@ -1,7 +1,7 @@
 <p align="center">
   <h4 align="center"
     </a>
-   <img width="70" height="50" alt="image" src="korn alpha graph.jpg" /> 
+   <img width="70" height="50" alt="image" src="Screenshot 2026-12-21 at 21.54.50.png" /> 
        <img width="70" height="50" alt="image" src="Screenshot 2026-12-21 at 21.54.14.png" </br>
 <div align="center">  
   </p>
