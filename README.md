@@ -32,9 +32,3 @@
     <p align="center">
   <img width="300" height="450" alt="Image" src="cfce5de52c7f7ef1509fd387a8c02097.gif" />
    </p>
-
-   <p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img width="200" height="300" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31lkbl5jbvdnbd4m4req3wq5aqri&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=000000&bar_color_cover=true">
-  </a>
-</p>
