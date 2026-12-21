@@ -1,7 +1,7 @@
 <p align="center">
   <h4 align="center"
     </a>
-   <img width="100" height="100" alt="image" src="korn alpha graph.jpg" /> <br>
+   <img width="50" height="50" alt="image" src="korn alpha graph.jpg" /> <br>
 <div align="center">  
   </p>
           <!--  GAMES  -->  
