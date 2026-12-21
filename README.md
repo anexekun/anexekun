@@ -22,7 +22,7 @@
  </details>
   <p align="center">
     <img alt="Image" src="tumblr_dbdeccb96e5231daeec23b75766aee9d_5815623a_400-2.jpg" </br>  
-    <img width="50" height="70" alt="image" src="blinkiesCafe-Is.gif"
+    <img width="200" height="350" alt="image" src="blinkiesCafe-Is.gif"
       </p>
     <p align="center">
   <img width="300" height="450" alt="Image" src="cfce5de52c7f7ef1509fd387a8c02097.gif" />
