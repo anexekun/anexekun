@@ -8,12 +8,12 @@
           <!--  GAMES  -->  
   <details>
    <summary>${\textsf{\color{#c3c7c3}about}}$</summary>
-    infp 5w4; final fantasy (vii, viii, x) enthusiast; nu metal / alt metal enjoyer -> sam river's biggest glazer (๑ᵔ⤙ᵔ๑) ;  love limp bizkit, korn, deftones ♡
+    infp 5w4; final fantasy (vii, viii, x) enthusiast; nu metal / alt metal enjoyer -> sam river's biggest glazer (๑ᵔ⤙ᵔ๑) ;  love limp bizkit, korn, deftones ♡ ; seeing limp bizkit in june!
   </details>
        <!--  GAMES  -->  
   <details>
     <summary>${\textsf{\color{#c3c7c3}dni + byf}}$</summary>
-    basic dni (dni homophobes; racists; shit such as ageplay). i talk a lot dont be intimidated im also cringe as fuck
+    basic dni (dni homophobes; racists; shit such as ageplay). dni 13-; 19+ - i talk a lot dont be intimidated im also cringe as fuck. i make a bunch of sexual jokes and friendly flirting js lmk if ur uncomfortable w it because ill try my best to respect that
 
  </details>
   <!--  GAMES  -->  
