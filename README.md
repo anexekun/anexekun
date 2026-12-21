@@ -8,17 +8,18 @@
           <!--  GAMES  -->  
   <details>
    <summary>${\textsf{\color{#c3c7c3}about}}$</summary>
-    i'm aly uhhh i love final fantasy games (ff7, ff8 nd currently playing ff10), i like drawing nd singing even tho I suck at singing (◞‸◟；) im also pretty good at pjsk ; ro/eng
+    infp 5w4; final fantasy (vii, viii, x) enthusiast; nu metal / alt metal enjoyer -> sam river's biggest glazer (๑ᵔ⤙ᵔ๑) ;  love limp bizkit, korn, deftones ♡
   </details>
        <!--  GAMES  -->  
   <details>
     <summary>${\textsf{\color{#c3c7c3}dni + byf}}$</summary>
-    uhh i don't rlly have a dni excluding maybe don't int w me if u have no interest in hearing me yap abt my fandoms or if u ship incest ships or idk minor x adult. i make a lot of sexual jokes nd i swear a lot. c+h free always ദ്ദി˙∇˙)ว
+    basic dni (dni homophobes; racists; shit such as ageplay). i talk a lot dont be intimidated im also cringe as fuck
+
  </details>
   <!--  GAMES  -->  
   <details>
     <summary>${\textsf{\color{#c3c7c3}my bsfs}}$</summary>
-    yes they DO get a separate section ily ral, esli, monci, yasmine nd elias (∩˃o˂∩)♡
+     ily ral, esli, vic, yasmine nd elias ♡
  </details>
   <p align="center">
     <img width="150" height="300" alt="Image" src="tumblr_dbdeccb96e5231daeec23b75766aee9d_5815623a_400-2.jpg" </br> 
