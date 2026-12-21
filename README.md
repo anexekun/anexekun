@@ -1,7 +1,7 @@
 <p align="center">
   <h4 align="center"
     </a>
-   <img width="500" height="400" alt="image" src="Screenshot 2026-09-09 at 22.16.14.png" /> <br>
+   <img width="500" height="400" alt="image" src="deftones.jpg" /> <br>
 <div align="center">  
   </p>
           <!--  GAMES  -->  
