@@ -21,9 +21,10 @@
     yes they DO get a separate section ily ral, esli, monci, yasmine nd elias (∩˃o˂∩)♡
  </details>
   <p align="center">
-    <img width="200" height="350" alt="Image" src="tumblr_dbdeccb96e5231daeec23b75766aee9d_5815623a_400-2.jpg" </br>  
+    <img width="150" height="300" alt="Image" src="tumblr_dbdeccb96e5231daeec23b75766aee9d_5815623a_400-2.jpg" </br> 
+    <img width="150" height="300" alt="Image" src="tumblr_4afbdf542b7cd11eaef438255105bfe9_881a7a83_250-2.webp" />
       </p>
     <p align="center">
   <img width="300" height="450" alt="Image" src="cfce5de52c7f7ef1509fd387a8c02097.gif" />
    </p>
-<img width="300" height="450" alt="Image" src="tumblr_4afbdf542b7cd11eaef438255105bfe9_881a7a83_250-2.webp" />
+
