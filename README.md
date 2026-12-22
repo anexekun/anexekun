@@ -15,7 +15,7 @@
        <!--  GAMES  -->  
   <details>
     <summary>${\textsf{\color{#c3c7c3}dni + byf}}$</summary>
-    basic dni (dni homophobes; racists; shit such as ageplay). dni 13-; 19+ </br>
+    basic dni (dni homophobes; racists; shit such as ageplay). </br>
     i talk a lot dont be intimidated im also cringe as fuck. 
     i make a bunch of sexual jokes and </br> friendly flirting js lmk if ur uncomfortable w it because ill try my best to respect that
 
